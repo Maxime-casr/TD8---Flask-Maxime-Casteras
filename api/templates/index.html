@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="description" content="API Flask sur les employés d'une entreprise">
-    <meta name="author" content="Maxio">
+    <meta name="author" content="Maxime">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>API Employés - Flask</title>
 
@@ -36,6 +36,38 @@
         a:hover {
             text-decoration: underline;
         }
+        form {
+            margin-top: 30px;
+            background-color: #fff;
+            display: inline-block;
+            padding: 20px 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input {
+            padding: 8px;
+            width: 200px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #0078d7;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #005fa3;
+        }
         footer {
             margin-top: 60px;
             padding: 1rem;
@@ -54,10 +86,31 @@
     <main>
         <p>Accédez à la base complète ici :</p>
         <p><a href="/api/v1/resources/employees/all">→ Voir tous les employés</a></p>
+
+        <h2>Filtrer les employés</h2>
+        <form method="get" action="/api/v1/resources/employees">
+            <label for="id">ID :</label>
+            <input type="text" id="id" name="id">
+
+            <label for="Nom">Nom :</label>
+            <input type="text" id="Nom" name="Nom">
+
+            <label for="Prenom">Prénom :</label>
+            <input type="text" id="Prenom" name="Prenom">
+
+            <label for="Fonction">Fonction :</label>
+            <input type="text" id="Fonction" name="Fonction">
+
+            <label for="Anciennete">Ancienneté :</label>
+            <input type="text" id="Anciennete" name="Anciennete">
+
+            <button type="submit">Rechercher</button>
+        </form>
     </main>
 
     <footer>
-        <p>Projet TD Flask - M1 DATAIA © 2025</p>
+        <p>Projet TD Flask</p>
     </footer>
 </body>
 </html>
+
