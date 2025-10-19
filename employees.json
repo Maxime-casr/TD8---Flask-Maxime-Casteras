@@ -1,0 +1,23 @@
+[
+    {
+        "id": 0,
+        "Nom": "Dupont",
+        "Prenom": "Jean",
+        "Fonction": "Developpeur",
+        "Anciennete": 5
+    },
+    {
+        "id": 1,
+        "Nom": "Durand",
+        "Prenom": "Elodie",
+        "Fonction": "Directrice Commerciale",
+        "Anciennete": 4
+    },
+    {
+        "id": 2,
+        "Nom": "Lucas",
+        "Prenom": "Jeremie",
+        "Fonction": "DRH",
+        "Anciennete": 4
+    }
+]
